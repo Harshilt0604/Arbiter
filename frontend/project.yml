@@ -1,0 +1,22 @@
+name: Arbiter
+options:
+  bundleIdPrefix: io.arbiter
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+    MACOSX_DEPLOYMENT_TARGET: 14.0
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  Arbiter:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/Arbiter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.arbiter.app
+        INFOPLIST_FILE: Sources/Arbiter/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_ENTITLEMENTS: Sources/Arbiter/Arbiter.entitlements

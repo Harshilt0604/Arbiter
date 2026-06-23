@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+*.egg-info/
+
+# Database (never upload real data)
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Xcode / SwiftUI
+*.xcworkspace
+*.xcuserdata
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+
+# Anaconda
+.conda/
+anaconda3/
+
+# Secrets / keys
+*.pem
+*.key
+.env
+config.secret.*
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
